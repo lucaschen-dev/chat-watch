@@ -1,0 +1,1825 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "API key": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API 密钥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API 金鑰"
+          }
+        }
+      }
+    },
+    "API key settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API 密钥设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API 金鑰設定"
+          }
+        }
+      }
+    },
+    "Account verification failed. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "账号验证失败，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "帳號驗證失敗，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "Allow ChatGPT plan access when reconnecting on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已登录，但没有允许使用 ChatGPT 套餐。请在 iPhone 上重新连接并同意。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在 iPhone 上重新連接並允許使用 ChatGPT 方案。"
+          }
+        }
+      }
+    },
+    "Allow the app to use your ChatGPT plan to finish connecting.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请允许使用 ChatGPT 套餐以完成连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請允許使用 ChatGPT 方案以完成連接。"
+          }
+        }
+      }
+    },
+    "Anthropic API data retention": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic API 数据保留说明"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic API 資料保留說明"
+          }
+        }
+      }
+    },
+    "Authorization was not completed. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授权未完成，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授權未完成，請重試。"
+          }
+        }
+      }
+    },
+    "Chat Watch": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Watch"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Watch"
+          }
+        }
+      }
+    },
+    "Chat Watch keeps recent chats on your watch. If you turn on sync on your iPhone, up to 20 recent conversations from Chat Watch are copied to the paired iPhone. You can turn off sync to clear the copies on that iPhone. Deleting a synced chat on your iPhone also deletes it from the watch when the devices reconnect. Chat Watch sync uses the paired-device connection and does not import conversation history from provider accounts.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Watch 在手表上保存最近对话。在 iPhone 上打开同步后，Chat Watch 的最近对话会复制到配对的 iPhone，最多 20 段。关闭同步会清除这台 iPhone 上的副本。在 iPhone 上删除已同步的对话后，设备重新连接时也会从手表删除该对话。同步使用配对连接，范围仅限 Chat Watch 内的对话。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Watch 在手錶上儲存最近對話。在 iPhone 上開啟同步後，Chat Watch 的最近對話會複製到配對的 iPhone，最多 20 段。關閉同步會清除這部 iPhone 上的副本。在 iPhone 上刪除已同步的對話後，裝置重新連線時也會從手錶刪除該對話。同步使用配對連線，範圍僅限 Chat Watch 內的對話。"
+          }
+        }
+      }
+    },
+    "Chat Watch uses the account ID and email provided by OpenAI to connect your watch.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接手表会使用 OpenAI 提供的账号标识和邮箱。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "連接手錶會使用 OpenAI 提供的帳號識別碼和電子郵件地址。"
+          }
+        }
+      }
+    },
+    "ChatGPT": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT"
+          }
+        }
+      }
+    },
+    "Check your API quota or billing with this provider.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在该服务查看 API 额度或账单。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請至該服務查看 API 額度或帳單。"
+          }
+        }
+      }
+    },
+    "Choose Model": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择模型"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇模型"
+          }
+        }
+      }
+    },
+    "Choose which AI service to use and agree to share with that service before sending a question. Your watch sends up to 24 messages from the current conversation directly to the selected provider to generate an answer. Apple handles system dictation. Chat Watch receives only the resulting text. The provider’s terms and privacy policy govern how it processes and retains requests.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请选择 AI 服务，并在提问前同意与该服务分享内容。手表会把当前对话中最多 24 条消息直接发给所选服务商，用于生成回答。Apple 处理系统听写，Chat Watch 只收到转写后的文字。服务商按自己的条款和隐私政策处理及保留请求。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請選擇 AI 服務，並在提問前同意與該服務分享內容。手錶會把目前對話中最多 24 則訊息直接傳給選定的服務供應商，用於產生回答。Apple 處理系統聽寫，Chat Watch 只收到轉寫後的文字。服務供應商依自己的條款和隱私權政策處理及保留請求。"
+          }
+        }
+      }
+    },
+    "Connect ChatGPT on your iPhone first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有连接 ChatGPT，请在 iPhone 上完成连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先在 iPhone 上連接 ChatGPT。"
+          }
+        }
+      }
+    },
+    "Connecting your watch…": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在连接手表…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在連接手錶…"
+          }
+        }
+      }
+    },
+    "Contacting your watch…": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在联系手表…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在聯繫手錶…"
+          }
+        }
+      }
+    },
+    "Continue with ChatGPT": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 ChatGPT 登录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 ChatGPT 登入"
+          }
+        }
+      }
+    },
+    "Conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話"
+          }
+        }
+      }
+    },
+    "Copies recent chats from your Apple Watch to this iPhone using the paired connection. Turn off sync to clear this iPhone’s copies.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过配对连接，把 Apple Watch 上的最近对话复制到这台 iPhone。关闭同步可清除这台 iPhone 上的副本。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透過配對連線，將 Apple Watch 上的最近對話複製到這部 iPhone。關閉同步可清除這部 iPhone 上的副本。"
+          }
+        }
+      }
+    },
+    "Could not complete sign-in. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能完成登录，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能完成登入，請重試。"
+          }
+        }
+      }
+    },
+    "Could not open the sign-in page. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打不开登录页，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟登入頁，請重試。"
+          }
+        }
+      }
+    },
+    "Could not verify a model for this provider. Check your connection and API access, then try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没能验证可用模型。请检查网络和 API 权限后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法驗證可用模型。請檢查網路和 API 權限後重試。"
+          }
+        }
+      }
+    },
+    "Couldn’t remove the key. Open the watch app and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没能移除密钥。请在手表上打开 App 后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法移除金鑰。請在手錶上打開 App 後再試一次。"
+          }
+        }
+      }
+    },
+    "Couldn’t save the key. Open the watch app and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没能保存密钥。请在手表上打开 App 后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法儲存金鑰。請在手錶上打開 App 後再試一次。"
+          }
+        }
+      }
+    },
+    "Delete chat": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除对话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除對話"
+          }
+        }
+      }
+    },
+    "Delete this chat from your watch and iPhone?": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要从手表和 iPhone 删除这段对话吗？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要從手錶和 iPhone 刪除這段對話嗎？"
+          }
+        }
+      }
+    },
+    "Enter OpenAI, Gemini, Claude, or Grok API keys on your iPhone while Chat Watch is open on the paired watch. The iPhone transfers each key to the watch, where it is stored in Keychain. The iPhone does not keep a copy of the key. API usage is billed by the corresponding provider.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入 OpenAI、Gemini、Claude 或 Grok 的 API 密钥时，请在配对手表上打开 Chat Watch。iPhone 将密钥传给手表，由手表的钥匙串保存。iPhone 不保留密钥副本。API 用量由相应服务商计费。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入 OpenAI、Gemini、Claude 或 Grok 的 API 金鑰時，請在配對的手錶上打開 Chat Watch。iPhone 將金鑰傳給手錶，由手錶的鑰匙圈儲存。iPhone 不保留金鑰副本。API 用量由對應的服務供應商計費。"
+          }
+        }
+      }
+    },
+    "Gemini API data terms": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini API 数据条款"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini API 資料條款"
+          }
+        }
+      }
+    },
+    "Gemini unpaid usage": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini 免费用量"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini 免費用量"
+          }
+        }
+      }
+    },
+    "Google may use your messages and the generated answers to improve products and technologies when you use unpaid Gemini services. Do not send personal, sensitive, or confidential information with unpaid Gemini usage.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Gemini 免费服务时，Google 可能用你的消息和生成的回答改进产品与技术。请勿在免费用量中发送个人、敏感或机密信息。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Gemini 免費服務時，Google 可能用你的訊息和產生的回答改進產品與技術。請勿在免費用量中傳送個人、敏感或機密資訊。"
+          }
+        }
+      }
+    },
+    "Google privacy policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 隐私政策"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google 隱私權政策"
+          }
+        }
+      }
+    },
+    "Grok API data practices": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grok API 数据处理说明"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grok API 資料處理說明"
+          }
+        }
+      }
+    },
+    "I confirm I’m 18 or older.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我确认已年满 18 岁。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我確認已年滿 18 歲。"
+          }
+        }
+      }
+    },
+    "Install Chat Watch on your watch.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在手表上安装 Chat Watch。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在手錶上安裝 Chat Watch。"
+          }
+        }
+      }
+    },
+    "Key saved": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存密钥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已儲存金鑰"
+          }
+        }
+      }
+    },
+    "Key saved on Apple Watch": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密钥已存到手表"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金鑰已儲存至手錶"
+          }
+        }
+      }
+    },
+    "Loading…": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加载中…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "載入中…"
+          }
+        }
+      }
+    },
+    "Manage API usage and keys on the OpenAI API platform.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 OpenAI API 平台管理用量和密钥。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 OpenAI API 平台管理用量和金鑰。"
+          }
+        }
+      }
+    },
+    "No recent chats yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有最近对话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒有最近對話"
+          }
+        }
+      }
+    },
+    "No reply is available from this model. Choose an available model.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前模型无法回答，请选择其他可用模型。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前模型無法回答，請選擇其他可用模型。"
+          }
+        }
+      }
+    },
+    "Open Chat Watch on your Apple Watch and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在 Apple Watch 上打开 Chat Watch 后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在 Apple Watch 上開啟 Chat Watch 後重試。"
+          }
+        }
+      }
+    },
+    "Open Chat Watch on your Apple Watch before saving or removing a key. Your watch stores the key in Keychain. The provider bills API usage to your account.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在手表上打开 Chat Watch，再保存或移除密钥。密钥存于手表的钥匙串，API 用量由服务商计入你的账号。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在手錶上打開 Chat Watch，再儲存或移除金鑰。金鑰儲存在手錶的鑰匙圈，API 用量由服務供應商計入你的帳號。"
+          }
+        }
+      }
+    },
+    "Open Chat Watch on your watch once to begin.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先在手表上打开一次 Chat Watch。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先在手錶上打開一次 Chat Watch。"
+          }
+        }
+      }
+    },
+    "Open Chat Watch on your watch to finish connecting.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在手表上打开 Chat Watch，完成连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在手錶上打開 Chat Watch，完成連接。"
+          }
+        }
+      }
+    },
+    "OpenAI privacy policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI 隐私政策"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI 隱私權政策"
+          }
+        }
+      }
+    },
+    "OpenAI sign-in is temporarily unavailable. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI 登录服务暂时不可用，稍后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI 登入服務暫時無法使用，請稍後再試。"
+          }
+        }
+      }
+    },
+    "Opens the OpenAI sign-in page.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 OpenAI 的登录页面。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開 OpenAI 的登入頁面。"
+          }
+        }
+      }
+    },
+    "Pair an Apple Watch to continue.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先配对 Apple Watch。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先配對 Apple Watch。"
+          }
+        }
+      }
+    },
+    "Paste API key": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "粘贴 API 密钥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "貼上 API 金鑰"
+          }
+        }
+      }
+    },
+    "Plan usage is temporarily unavailable. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂时无法确认套餐用量，稍后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫時無法確認方案用量，請稍後再試。"
+          }
+        }
+      }
+    },
+    "Privacy policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐私政策"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隱私權政策"
+          }
+        }
+      }
+    },
+    "Provider API keys": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务商 API 密钥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務供應商 API 金鑰"
+          }
+        }
+      }
+    },
+    "Provider privacy information": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务商的隐私说明"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務供應商的隱私權資訊"
+          }
+        }
+      }
+    },
+    "Questions and dictation": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提问与听写"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提問與聽寫"
+          }
+        }
+      }
+    },
+    "Recent chats": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近对话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近對話"
+          }
+        }
+      }
+    },
+    "Reconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新连接"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新連接"
+          }
+        }
+      }
+    },
+    "Remove key": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除密钥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除金鑰"
+          }
+        }
+      }
+    },
+    "Remove this key from your watch?": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要从手表移除这个密钥吗？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要從手錶移除這把金鑰嗎？"
+          }
+        }
+      }
+    },
+    "Revoke consent for a provider or delete your chats from the watch. Signing out of ChatGPT clears its credentials and chats on your watch and requests revocation from OpenAI. Removing another provider’s API key keeps that provider’s chats available for manual deletion. You can also revoke keys from your provider’s account settings. Deletion from Chat Watch applies to copies in the app. Requests already sent to a provider follow its own retention and deletion policies.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你可以在手表上撤回对某家服务商的同意，或删除对话。退出 ChatGPT 会清除手表上的 ChatGPT 凭证和对话，并向 OpenAI 请求撤销授权。移除其他服务商的 API 密钥后，该服务的对话仍可手动删除。也可以在服务商的账号设置里撤销密钥。从 Chat Watch 删除的是 App 内的副本。已发给服务商的请求适用该服务商的保留和删除政策。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你可以在手錶上撤回對某家服務供應商的同意，或刪除對話。登出 ChatGPT 會清除手錶上的 ChatGPT 憑證和對話，並向 OpenAI 請求撤銷授權。移除其他服務供應商的 API 金鑰後，該服務的對話仍可手動刪除。也可以在服務供應商的帳號設定中撤銷金鑰。從 Chat Watch 刪除的是 App 內的副本。已傳給服務供應商的請求適用該服務供應商的保留和刪除政策。"
+          }
+        }
+      }
+    },
+    "Save key": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存密钥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存金鑰"
+          }
+        }
+      }
+    },
+    "Services": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務"
+          }
+        }
+      }
+    },
+    "Sign in to your ChatGPT plan on OpenAI’s website. Apple’s paired-device connection passes the authorization result to your watch. Chat Watch uses the account ID and email provided by OpenAI to connect your watch. Your iPhone shows the connected email. Your watch stores ChatGPT credentials in Keychain.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你在 OpenAI 的网站登录并授权使用 ChatGPT 套餐。授权结果通过 Apple 的配对连接交给手表。Chat Watch 使用 OpenAI 提供的账号标识和邮箱来连接手表，已连接的邮箱会显示在 iPhone 上。ChatGPT 凭证保存在手表的钥匙串中。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你在 OpenAI 的網站登入並授權使用 ChatGPT 方案。授權結果透過 Apple 的配對連線交給手錶。Chat Watch 使用 OpenAI 提供的帳號識別碼和電子郵件地址來連接手錶，已連接的電子郵件地址會顯示在 iPhone 上。ChatGPT 憑證儲存在手錶的鑰匙圈中。"
+          }
+        }
+      }
+    },
+    "Sign-in and accounts": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录与账号"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入與帳號"
+          }
+        }
+      }
+    },
+    "Sign-in was not accepted. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录没有被接受，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入未獲接受，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "Signed out on Apple Watch. To confirm access was revoked, disconnect Chat Watch in ChatGPT Settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在 Apple Watch 上退出。可在 ChatGPT 设置中移除 Chat Watch，以确认已撤销授权。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在 Apple Watch 上登出。可在 ChatGPT 設定中移除 Chat Watch，以確認已撤銷授權。"
+          }
+        }
+      }
+    },
+    "Something went wrong. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出了点问题，请再试一次。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "發生問題，請再試一次。"
+          }
+        }
+      }
+    },
+    "Stopped": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        }
+      }
+    },
+    "Sync recent chats": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步最近对话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步最近對話"
+          }
+        }
+      }
+    },
+    "The authorization code expired. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授权码已失效，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授權碼已失效，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "The authorization could not be verified. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授权结果对不上，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法驗證授權，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "The provider denied access. Check the key permissions and account region.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务拒绝访问，请检查密钥权限和账号地区。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務拒絕存取，請檢查金鑰權限和帳號地區。"
+          }
+        }
+      }
+    },
+    "The reply is incomplete. You can retry.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回答没有生成完整，可以重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回答尚未完成，你可以重試。"
+          }
+        }
+      }
+    },
+    "The reply was interrupted. You can retry.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回答中断了，可以重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回答已中斷，你可以重試。"
+          }
+        }
+      }
+    },
+    "The request failed. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求没有成功，请再试一次。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請求未成功，請再試一次。"
+          }
+        }
+      }
+    },
+    "The service denied access. Check region and permissions.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求被拒绝，可能是地区或权限限制。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務拒絕存取，請確認地區與權限。"
+          }
+        }
+      }
+    },
+    "The service is temporarily unavailable. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务暂时不可用，稍后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務暫時無法使用，請稍後再試。"
+          }
+        }
+      }
+    },
+    "The service returned an error. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务暂时出错，稍后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務暫時發生錯誤，請稍後再試。"
+          }
+        }
+      }
+    },
+    "The service returned an unreadable response. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务返回了无法识别的内容，稍后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務回傳了無法讀取的內容，請稍後再試。"
+          }
+        }
+      }
+    },
+    "The sign-in page closed without returning a result. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录页关闭了，未收到结果，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入頁已關閉，未收到結果，請重試。"
+          }
+        }
+      }
+    },
+    "The sign-in response did not match the request. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录结果与请求不匹配，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入結果與請求不符，請重試。"
+          }
+        }
+      }
+    },
+    "The sign-in response was missing an authorization code. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录结果中没有授权码，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入結果缺少授權碼，請重試。"
+          }
+        }
+      }
+    },
+    "The sign-in service returned an error. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录服务返回错误，请再试一次。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入服務發生錯誤，請再試一次。"
+          }
+        }
+      }
+    },
+    "The sign-in window closed before OpenAI authorization was received.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录窗口关闭了，未收到 OpenAI 授权。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入視窗已關閉，未收到 OpenAI 授權。"
+          }
+        }
+      }
+    },
+    "The watch could not update its Keychain. Unlock it and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手表无法更新钥匙串。请解锁手表后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手錶無法更新鑰匙圈。請解鎖手錶後重試。"
+          }
+        }
+      }
+    },
+    "The watch did not finish connecting. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手表没有完成连接，请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手錶未完成連接，請重試。"
+          }
+        }
+      }
+    },
+    "This API key was not accepted. Check its value and permissions.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API Key 未获接受，请检查密钥及权限。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API Key 未獲接受，請檢查金鑰及權限。"
+          }
+        }
+      }
+    },
+    "This account or workspace cannot use the ChatGPT plan in this app.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个账号或工作区目前不能在其他 App 里使用 ChatGPT 套餐。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此帳號或工作區目前無法在這個 App 使用 ChatGPT 方案。"
+          }
+        }
+      }
+    },
+    "This action needs authorization. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前授权不包含这项操作，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此操作需要授權，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "This connection attempt expired. Try again on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这次连接已过期，请在 iPhone 上重新点一次。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這次連接已過期，請在 iPhone 上重試。"
+          }
+        }
+      }
+    },
+    "This device can’t connect to Apple Watch.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这台设备无法连接 Apple Watch。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這部裝置無法連接 Apple Watch。"
+          }
+        }
+      }
+    },
+    "This model cannot handle the request. Try another model.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个模型不支持当前请求，换一个模型试试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此模型無法處理此請求，請更換模型。"
+          }
+        }
+      }
+    },
+    "This provider rejected the API key. Update it on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务拒绝了 API Key，请在 iPhone 上更新。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務拒絕了 API Key，請在 iPhone 上更新。"
+          }
+        }
+      }
+    },
+    "This type of request is unavailable.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个请求方式不受支持。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此類請求目前無法使用。"
+          }
+        }
+      }
+    },
+    "To switch accounts, remove the current account on your watch first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录的账号和之前的不一样。要换账号，请先在手表上移除当前账号。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "若要更換帳號，請先在手錶上移除目前帳號。"
+          }
+        }
+      }
+    },
+    "Waiting for sign-in…": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待你登录…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待你登入…"
+          }
+        }
+      }
+    },
+    "Watch connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手表已连接"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手錶已連接"
+          }
+        }
+      }
+    },
+    "Withdrawal and deletion": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤回同意与删除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤回同意與刪除"
+          }
+        }
+      }
+    },
+    "You": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你"
+          }
+        }
+      }
+    },
+    "You reached a rate or usage limit. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求太频繁或用量已满，稍后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已達頻率或用量上限，請稍後再試。"
+          }
+        }
+      }
+    },
+    "You reached your usage limit. Check chatgpt.com/settings/usage.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已达到用量上限。可在 chatgpt.com/settings/usage 查看和调整。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已達用量上限。請到 chatgpt.com/settings/usage 查看。"
+          }
+        }
+      }
+    },
+    "Your ChatGPT plan": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用你的 ChatGPT 套餐"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用你的 ChatGPT 方案"
+          }
+        }
+      }
+    },
+    "Your sign-in could not be verified. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法验证登录身份，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法驗證登入身分，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "Your sign-in expired. Reconnect on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录已失效，请在 iPhone 上重新连接。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入已失效，請在 iPhone 上重新連接。"
+          }
+        }
+      }
+    },
+    "Your watch is ready.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手表已就绪。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手錶已就緒。"
+          }
+        }
+      }
+    },
+    "You’re offline. Try again when connected.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络不可用，联网后再试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "網路無法使用，請連線後重試。"
+          }
+        }
+      }
+    },
+    "You’re offline. Your question is saved. Try again when connected.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络不可用，问题已保留，联网后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "網路無法使用。問題已保留，請連線後重試。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

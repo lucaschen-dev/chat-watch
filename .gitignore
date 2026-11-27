@@ -1,0 +1,23 @@
+.build-checks/
+.build/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.DS_Store
+
+# Xcode and SwiftPM artifacts
+.swiftpm/
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.mobileprovision
+
+# Private configuration and local logs
+.env
+.env.*
+*.local.xcconfig
+*.log
+*.p8
+*.p12
+*.pem
+*.key

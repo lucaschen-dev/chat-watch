@@ -1,0 +1,728 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2659F45B8F712EEFA333192E /* WristAskCore in Frameworks */ = {isa = PBXBuildFile; productRef = 54D2EC034723EF13517F8032 /* WristAskCore */; };
+		BF675F57043C6D7A424135EF /* WristAskCore in Frameworks */ = {isa = PBXBuildFile; productRef = 81D475C444659457AB03EEC4 /* WristAskCore */; };
+		DEC252D9F3C4700B349EF087 /* WristAskWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C557095C779D08B5BD8CF1C2 /* WristAskWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F847FE868A741D751C2EAB99 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 07A6D5C9562934A4E4B58482 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67D11E566B8B6BE574EA83E2;
+			remoteInfo = WristAskWatch;
+		};
+		C32898C4708A85D36C50190F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 07A6D5C9562934A4E4B58482 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9CB014DF4DD23E21D9CB8F42;
+			remoteInfo = WristAsk;
+		};
+		41385AA445BA0D3A66B6C2A1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 07A6D5C9562934A4E4B58482 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67D11E566B8B6BE574EA83E2;
+			remoteInfo = WristAskWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AF1D64967A87B757C94BAC87 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				DEC252D9F3C4700B349EF087 /* WristAskWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1B0D9178DCE0803E9FFA250B /* WristAsk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WristAsk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C557095C779D08B5BD8CF1C2 /* WristAskWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WristAskWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		316D5877D05333F54EF32F26 /* LocalNetworking.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = LocalNetworking.plist; sourceTree = "<group>"; };
+		E4F5AA3A9F079B84ACCBDD4E /* WristAskCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = WristAskCore; sourceTree = "<group>"; };
+		9B798B4E146D117D07717B94 /* WristAskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WristAskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4C61F2EA5A26BC35898B711 /* WristAskWatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WristAskWatchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8DBB11242FE063C61996C0B1 /* SharedUI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SharedUI;
+			sourceTree = "<group>";
+		};
+		4FAB5D087350AC2AC2C140A4 /* WristAsk */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WristAsk;
+			sourceTree = "<group>";
+		};
+		172EBBF9BC6EE7A341C8CB64 /* WristAskWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WristAskWatch;
+			sourceTree = "<group>";
+		};
+		1E0C837F32C6E8C4D12BAD12 /* WristAskUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WristAskUITests;
+			sourceTree = "<group>";
+		};
+		709B420F7592F29FF527EE8F /* WristAskWatchUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WristAskWatchUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AD86E541ECDF87A031AD8CEB /* PBXFrameworksBuildPhase */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2659F45B8F712EEFA333192E /* WristAskCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4998C60386A0AF362440D30 /* PBXFrameworksBuildPhase */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF675F57043C6D7A424135EF /* WristAskCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1A559E03706EFEF8F8AF807 /* PBXFrameworksBuildPhase */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4F7A3324BE01DC33194941B /* PBXFrameworksBuildPhase */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A39A57C2B1E37509D43C6473 = {
+			isa = PBXGroup;
+			children = (
+				4FAB5D087350AC2AC2C140A4 /* WristAsk */,
+				172EBBF9BC6EE7A341C8CB64 /* WristAskWatch */,
+				8DBB11242FE063C61996C0B1 /* SharedUI */,
+				1E0C837F32C6E8C4D12BAD12 /* WristAskUITests */,
+				709B420F7592F29FF527EE8F /* WristAskWatchUITests */,
+				E4F5AA3A9F079B84ACCBDD4E /* WristAskCore */,
+				7741E6A0882D16E447459F8E /* Config */,
+				1D88388BBB77371AC5B087E7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7741E6A0882D16E447459F8E /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				316D5877D05333F54EF32F26 /* LocalNetworking.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		1D88388BBB77371AC5B087E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B0D9178DCE0803E9FFA250B /* WristAsk.app */,
+				C557095C779D08B5BD8CF1C2 /* WristAskWatch.app */,
+				9B798B4E146D117D07717B94 /* WristAskUITests.xctest */,
+				B4C61F2EA5A26BC35898B711 /* WristAskWatchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9CB014DF4DD23E21D9CB8F42 /* WristAsk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B4B2A6BE00633F25E07BEB8 /* Build configuration list for PBXNativeTarget "WristAsk" */;
+			buildPhases = (
+				D4E42C5CB2367BF7C7024D88 /* Sources */,
+				AD86E541ECDF87A031AD8CEB /* Frameworks */,
+				A09F948BB5A4D12C91824157 /* Resources */,
+				AF1D64967A87B757C94BAC87 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A52EA244ADC49871F1DD3291 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8DBB11242FE063C61996C0B1 /* SharedUI */,
+				4FAB5D087350AC2AC2C140A4 /* WristAsk */,
+			);
+			name = WristAsk;
+			packageProductDependencies = (
+				54D2EC034723EF13517F8032 /* WristAskCore */,
+			);
+			productName = WristAsk;
+			productReference = 1B0D9178DCE0803E9FFA250B /* WristAsk.app */;
+			productType = "com.apple.product-type.application";
+		};
+		67D11E566B8B6BE574EA83E2 /* WristAskWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76EC76DE7418D1FB1290EA51 /* Build configuration list for PBXNativeTarget "WristAskWatch" */;
+			buildPhases = (
+				8371F14A037C347BAE7DE0F7 /* Sources */,
+				D4998C60386A0AF362440D30 /* Frameworks */,
+				B6448ADF5575B0F6C3E2F978 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8DBB11242FE063C61996C0B1 /* SharedUI */,
+				172EBBF9BC6EE7A341C8CB64 /* WristAskWatch */,
+			);
+			name = WristAskWatch;
+			packageProductDependencies = (
+				81D475C444659457AB03EEC4 /* WristAskCore */,
+			);
+			productName = WristAskWatch;
+			productReference = C557095C779D08B5BD8CF1C2 /* WristAskWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B59431E73647D1E0E5EF3EC4 /* WristAskUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C8766705F2496B53B610D31 /* Build configuration list for PBXNativeTarget "WristAskUITests" */;
+			buildPhases = (
+				D5F09C649507313FBDB081D8 /* Sources */,
+				A1A559E03706EFEF8F8AF807 /* Frameworks */,
+				C97E708D5B4D54A4BCDCFB70 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9EA4EDEDA5A31BFEF5ED07CB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1E0C837F32C6E8C4D12BAD12 /* WristAskUITests */,
+			);
+			name = WristAskUITests;
+			productName = WristAskUITests;
+			productReference = 9B798B4E146D117D07717B94 /* WristAskUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		388219DCE06B61A15185A521 /* WristAskWatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC4F9037D3B009A3467E1B5D /* Build configuration list for PBXNativeTarget "WristAskWatchUITests" */;
+			buildPhases = (
+				5D0A4CDB6A4D914467FCA7C5 /* Sources */,
+				E4F7A3324BE01DC33194941B /* Frameworks */,
+				6C3AC8A42699E18CBC04A879 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				43A734FC0BFC2BF8EF0D8F15 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				709B420F7592F29FF527EE8F /* WristAskWatchUITests */,
+			);
+			name = WristAskWatchUITests;
+			productName = WristAskWatchUITests;
+			productReference = B4C61F2EA5A26BC35898B711 /* WristAskWatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		07A6D5C9562934A4E4B58482 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					9CB014DF4DD23E21D9CB8F42 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					67D11E566B8B6BE574EA83E2 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					B59431E73647D1E0E5EF3EC4 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 9CB014DF4DD23E21D9CB8F42;
+					};
+					388219DCE06B61A15185A521 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 67D11E566B8B6BE574EA83E2;
+					};
+				};
+			};
+			buildConfigurationList = 8D2A7998D3AD163AC4814F7C /* Build configuration list for PBXProject "WristAsk" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = A39A57C2B1E37509D43C6473;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				89211ED3E4F41D3890F439A3 /* XCLocalSwiftPackageReference "WristAskCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1D88388BBB77371AC5B087E7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9CB014DF4DD23E21D9CB8F42 /* WristAsk */,
+				67D11E566B8B6BE574EA83E2 /* WristAskWatch */,
+				B59431E73647D1E0E5EF3EC4 /* WristAskUITests */,
+				388219DCE06B61A15185A521 /* WristAskWatchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A09F948BB5A4D12C91824157 /* PBXResourcesBuildPhase */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6448ADF5575B0F6C3E2F978 /* PBXResourcesBuildPhase */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97E708D5B4D54A4BCDCFB70 /* PBXResourcesBuildPhase */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C3AC8A42699E18CBC04A879 /* PBXResourcesBuildPhase */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D4E42C5CB2367BF7C7024D88 /* PBXSourcesBuildPhase */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8371F14A037C347BAE7DE0F7 /* PBXSourcesBuildPhase */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5F09C649507313FBDB081D8 /* PBXSourcesBuildPhase */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D0A4CDB6A4D914467FCA7C5 /* PBXSourcesBuildPhase */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A52EA244ADC49871F1DD3291 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 67D11E566B8B6BE574EA83E2 /* WristAskWatch */;
+			targetProxy = F847FE868A741D751C2EAB99 /* PBXContainerItemProxy */;
+		};
+		9EA4EDEDA5A31BFEF5ED07CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9CB014DF4DD23E21D9CB8F42 /* WristAsk */;
+			targetProxy = C32898C4708A85D36C50190F /* PBXContainerItemProxy */;
+		};
+		43A734FC0BFC2BF8EF0D8F15 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 67D11E566B8B6BE574EA83E2 /* WristAskWatch */;
+			targetProxy = 41385AA445BA0D3A66B6C2A1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B6E0C61F74EFACA09519019B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = org.example.ChatWatch;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		134690BB251A106AB79A50E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = org.example.ChatWatch;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		31D6741BEC7892689502B3B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/LocalNetworking.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Chat Watch";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3085AD650D811792324AF0A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Chat Watch";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DBE2365EB68CAB0597FECF25 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/LocalNetworking.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Chat Watch";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_ID)";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		6A4BC476CFD81D60D6C65E96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Chat Watch";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_ID)";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		34210A6A243561C8F9EB9D61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = WristAsk;
+			};
+			name = Debug;
+		};
+		52723FF2623078411AC72061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = WristAsk;
+			};
+			name = Release;
+		};
+		B8CDA18E01B6E4F9B681D789 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchuitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = WristAskWatch;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		1DF4C74D8CC6F5723AA7368F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchuitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = WristAskWatch;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8D2A7998D3AD163AC4814F7C /* Build configuration list for PBXProject "WristAsk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6E0C61F74EFACA09519019B /* Debug */,
+				134690BB251A106AB79A50E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B4B2A6BE00633F25E07BEB8 /* Build configuration list for PBXNativeTarget "WristAsk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31D6741BEC7892689502B3B7 /* Debug */,
+				3085AD650D811792324AF0A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		76EC76DE7418D1FB1290EA51 /* Build configuration list for PBXNativeTarget "WristAskWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBE2365EB68CAB0597FECF25 /* Debug */,
+				6A4BC476CFD81D60D6C65E96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C8766705F2496B53B610D31 /* Build configuration list for PBXNativeTarget "WristAskUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34210A6A243561C8F9EB9D61 /* Debug */,
+				52723FF2623078411AC72061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC4F9037D3B009A3467E1B5D /* Build configuration list for PBXNativeTarget "WristAskWatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8CDA18E01B6E4F9B681D789 /* Debug */,
+				1DF4C74D8CC6F5723AA7368F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		89211ED3E4F41D3890F439A3 /* XCLocalSwiftPackageReference "WristAskCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WristAskCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		54D2EC034723EF13517F8032 /* WristAskCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WristAskCore;
+		};
+		81D475C444659457AB03EEC4 /* WristAskCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WristAskCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 07A6D5C9562934A4E4B58482 /* Project object */;
+}
